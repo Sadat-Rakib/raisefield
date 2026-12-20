@@ -1,0 +1,3 @@
+{"resultCount": 2, "results": [
+ {"trackId": 111, "trackName": "Small App", "sellerName": "Sample Co", "averageUserRating": 4.1, "userRatingCount": 40, "trackViewUrl": "https://apps.apple.com/app/id111"},
+ {"trackId": 222, "trackName": "Big App", "sellerName": "Sample Corp", "averageUserRating": 4.62, "userRatingCount": 9000, "trackViewUrl": "https://apps.apple.com/app/id222"}]}

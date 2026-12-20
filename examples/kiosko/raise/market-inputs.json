@@ -1,0 +1,14 @@
+{
+  "currency": "USD",
+  "top_down": {
+    "category_spend": {"value": 900000000, "source": "assumption", "note": "sample: small retail software and services spend, Nigeria and Ghana"},
+    "sam_share": {"value": 0.2, "source": "assumption", "note": "sample: share that is stock and ordering tools"},
+    "som_share": {"value": 0.03, "source": "assumption", "note": "sample: 3% of SAM in 5 years"}
+  },
+  "bottom_up": {
+    "customers": {"value": 2500000, "source": "assumption", "note": "sample: small shops in both countries"},
+    "sam_share": {"value": 0.3, "source": "assumption", "note": "sample: shops with a smartphone that restock weekly"},
+    "price_per_year": {"value": 96, "source": "assumption", "note": "$8 a month"},
+    "som_share": {"value": 0.04, "source": "assumption", "note": "sample: 4% of SAM in 5 years"}
+  }
+}

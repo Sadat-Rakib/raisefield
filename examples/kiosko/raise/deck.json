@@ -1,0 +1,81 @@
+{
+  "startup": "Kiosko",
+  "contact": "",
+  "slides": [
+    {
+      "title": "Kiosko",
+      "big": "Stock and ordering for small shops in West Africa",
+      "points": [
+        "Pre-seed round"
+      ]
+    },
+    {
+      "title": "Problem",
+      "points": [
+        "Stock lives in a notebook",
+        "Best sellers run out, slow ones pile up",
+        "Every restock is a trip or many calls"
+      ]
+    },
+    {
+      "title": "Solution",
+      "points": [
+        "Count stock with a phone in seconds",
+        "Weekly reorder suggestions",
+        "One message sends the order to the distributor"
+      ]
+    },
+    {
+      "title": "Market",
+      "points": [
+        "TAM $240M",
+        "SAM $72M",
+        "SOM $2.9M"
+      ]
+    },
+    {
+      "title": "Competition",
+      "points": [
+        "ShelfCount (sample app): 24 of 48 recent 1-2 star reviews mention fees and pricing",
+        "TillMate (sample app): 21 of 41 recent 1-2 star reviews mention bugs and crashes"
+      ]
+    },
+    {
+      "title": "Business model",
+      "points": [
+        "$8 a month per customer",
+        "82% gross margin",
+        "LTV to CAC 13.4x"
+      ]
+    },
+    {
+      "title": "Traction",
+      "points": [
+        "120 shops use the beta every week (sample)"
+      ]
+    },
+    {
+      "title": "Go-to-market",
+      "points": [
+        "Field agents in two Lagos markets",
+        "About $14 to sign up a shop",
+        "100 paying shops in three months"
+      ]
+    },
+    {
+      "title": "Team",
+      "points": [
+        "Ada Okafor: ran a family shop for six years",
+        "Tunde Bello: built distributor ordering tools"
+      ]
+    },
+    {
+      "title": "The ask",
+      "points": [
+        "Raising $400K",
+        "Revenue year 3: $933.7K",
+        "Break-even: month 16"
+      ]
+    }
+  ]
+}

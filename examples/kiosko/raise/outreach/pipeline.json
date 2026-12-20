@@ -1,0 +1,30 @@
+{
+  "Sample Lagoon Angels": {
+    "status": "meeting",
+    "events": [
+      {
+        "event": "meeting",
+        "date": "2027-01-07",
+        "note": "invite drafted"
+      }
+    ]
+  },
+  "Sample Harbor Ventures": {
+    "status": "sent",
+    "events": [
+      {
+        "event": "sent",
+        "date": "2026-12-10",
+        "note": ""
+      }
+    ]
+  },
+  "Sample Savanna Capital": {
+    "status": "drafted",
+    "events": []
+  },
+  "Sample Northlight Fund": {
+    "status": "drafted",
+    "events": []
+  }
+}

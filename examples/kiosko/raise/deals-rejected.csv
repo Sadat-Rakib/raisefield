@@ -1,0 +1,3 @@
+investor,startup,date,round,amount_usd,country,sector,source_url,investor_url,notes,reason
+Sample Old Oak Partners,Sample Stockr,2024-03-01,Seed,900000,Nigeria,retail software,https://example.com/news/sample-stockr,,too old,older than 12 months
+Sample No Link VC,Sample Shopy,2026-06-01,Pre-seed,200000,Ghana,retail software,,,no source,no source link

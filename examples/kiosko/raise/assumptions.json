@@ -1,0 +1,20 @@
+{
+  "months": 36,
+  "start_cash": 20000,
+  "raise": 400000,
+  "raise_month": 2,
+  "price_per_month": 8,
+  "new_customers_month1": 60,
+  "growth_rate": 0.12,
+  "max_new_per_month": 900,
+  "churn_monthly": 0.035,
+  "cogs_pct": 0.18,
+  "cac": 14,
+  "team": [
+    {"role": "Founder", "salary": 2000, "start": 1},
+    {"role": "Engineer", "salary": 3000, "start": 3},
+    {"role": "Sales lead", "salary": 2200, "start": 6}
+  ],
+  "other_costs_monthly": 1500,
+  "other_costs_growth": 0.02
+}

@@ -1,0 +1,15 @@
+{
+  "name": "raisefield",
+  "owner": {
+    "name": "Mir Sadat Bin Rakib",
+    "url": "https://github.com/Sadat-Rakib"
+  },
+  "plugins": [
+    {
+      "name": "raisefield",
+      "source": "./",
+      "description": "11 fundraising skills for founders anywhere in the world.",
+      "category": "productivity"
+    }
+  ]
+}

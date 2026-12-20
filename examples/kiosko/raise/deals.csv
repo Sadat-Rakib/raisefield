@@ -1,0 +1,9 @@
+investor,startup,date,round,amount_usd,country,sector,source_url,investor_url,notes
+Sample Harbor Ventures,Sample Shopline,2026-09-14,Pre-seed,500000,Nigeria,retail software,https://example.com/news/sample-shopline,https://example.com/harbor,co-led
+Sample Harbor Ventures,Sample Agrolink,2026-05-02,Seed,1500000,Ghana,b2b commerce,https://example.com/news/sample-agrolink,https://example.com/harbor,
+Sample Savanna Capital,Sample Paylite,2026-07-21,Seed,2000000,Kenya,fintech,https://example.com/news/sample-paylite,https://example.com/savanna,
+Sample Savanna Capital,Sample Duka,2026-02-11,Pre-seed,300000,Kenya,retail software,https://example.com/news/sample-duka,https://example.com/savanna,
+Sample Lagoon Angels,Sample Marketbox,2026-10-03,Pre-seed,250000,Nigeria,b2b commerce,https://example.com/news/sample-marketbox,https://example.com/lagoon,angel syndicate
+Sample Northlight Fund,Sample Cartwise,2026-08-19,Series A,8000000,United States,retail software,https://example.com/news/sample-cartwise,,
+Sample Old Oak Partners,Sample Stockr,2024-03-01,Seed,900000,Nigeria,retail software,https://example.com/news/sample-stockr,,too old
+Sample No Link VC,Sample Shopy,2026-06-01,Pre-seed,200000,Ghana,retail software,,,no source

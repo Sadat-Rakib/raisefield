@@ -1,0 +1,5 @@
+rank,investor,score,deals_last_12m,latest_deal,countries,sectors,rounds,why,evidence,website
+1,Sample Lagoon Angels,92.9,1,2026-10-03,Nigeria,b2b commerce,Pre-seed,1 of 1 deals at pre-seed; 1 in your sector; 1 in your region; latest deal 2026-10-03 (Sample Marketbox),https://example.com/news/sample-marketbox,https://example.com/lagoon
+2,Sample Harbor Ventures,81.7,2,2026-09-14,"Ghana, Nigeria","b2b commerce, retail software","Pre-seed, Seed",1 of 2 deals at pre-seed; 2 in your sector; 2 in your region; latest deal 2026-09-14 (Sample Shopline),https://example.com/news/sample-agrolink https://example.com/news/sample-shopline,https://example.com/harbor
+3,Sample Savanna Capital,40.9,2,2026-07-21,Kenya,"fintech, retail software","Pre-seed, Seed",1 of 2 deals at pre-seed; 1 in your sector; latest deal 2026-07-21 (Sample Paylite),https://example.com/news/sample-duka https://example.com/news/sample-paylite,https://example.com/savanna
+4,Sample Northlight Fund,37.3,1,2026-08-19,United States,retail software,Series A,1 in your sector; latest deal 2026-08-19 (Sample Cartwise),https://example.com/news/sample-cartwise,

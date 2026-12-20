@@ -1,0 +1,50 @@
+{
+  "rivals": [
+    {
+      "reviews_read": 108,
+      "low_reviews": 48,
+      "themes": {
+        "fees and pricing": 24,
+        "customer support": 12,
+        "bugs and crashes": 12,
+        "cancellations and no-shows": 0,
+        "trust and safety": 0,
+        "payments": 0,
+        "account and login": 0,
+        "availability": 0
+      },
+      "weak_point": "fees and pricing",
+      "evidence": "24 of 48 recent 1-2 star reviews mention fees and pricing",
+      "examples": [
+        "The monthly fee went up again and they charged me twice.",
+        "Too expensive for a small shop, the price keeps rising.",
+        "The monthly fee went up again and they charged me twice."
+      ],
+      "app": "ShelfCount (sample app)",
+      "app_id": null
+    },
+    {
+      "reviews_read": 101,
+      "low_reviews": 41,
+      "themes": {
+        "bugs and crashes": 21,
+        "customer support": 10,
+        "fees and pricing": 0,
+        "cancellations and no-shows": 0,
+        "trust and safety": 0,
+        "payments": 0,
+        "account and login": 0,
+        "availability": 0
+      },
+      "weak_point": "bugs and crashes",
+      "evidence": "21 of 41 recent 1-2 star reviews mention bugs and crashes",
+      "examples": [
+        "App crashes when I open the stock list.",
+        "Sync is broken after the last update, lost my orders.",
+        "App crashes when I open the stock list."
+      ],
+      "app": "TillMate (sample app)",
+      "app_id": null
+    }
+  ]
+}

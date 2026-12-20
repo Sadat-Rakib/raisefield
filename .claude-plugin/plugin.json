@@ -1,0 +1,13 @@
+{
+  "name": "raisefield",
+  "description": "11 fundraising skills for founders anywhere in the world: competitor research, market sizing, a financial model, a business plan, a pitch deck, active investors worldwide, outreach drafts, pitch practice, term sheets, a data room and investor updates.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Mir Sadat Bin Rakib",
+    "url": "https://github.com/Sadat-Rakib"
+  },
+  "homepage": "https://github.com/Sadat-Rakib/raisefield",
+  "repository": "https://github.com/Sadat-Rakib/raisefield",
+  "license": "MIT",
+  "keywords": ["fundraising", "startups", "investors", "pitch-deck", "agent-skills"]
+}

@@ -1,0 +1,14 @@
+{
+  "startup": "Kiosko",
+  "idea": "a stock and ordering app for small shops in Lagos and Accra",
+  "one_liner": "stock and ordering for small shops in West Africa",
+  "country": "ng",
+  "country_name": "Nigeria",
+  "stage": "pre-seed",
+  "raise": 400000,
+  "sectors": ["retail software", "b2b commerce"],
+  "regions": ["Nigeria", "Ghana", "West Africa"],
+  "founder_name": "Ada Okafor",
+  "founder_email": "ada@kiosko.example",
+  "traction": "120 shops use the beta every week"
+}

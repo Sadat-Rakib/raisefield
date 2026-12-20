@@ -1,0 +1,714 @@
+{
+ "app_id": null,
+ "app": "TillMate (sample app)",
+ "country": "ng",
+ "reviews": [
+  {
+   "id": "0",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "App crashes when I open the stock list.",
+   "date": "2026-10-01"
+  },
+  {
+   "id": "1",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Sync is broken after the last update, lost my orders.",
+   "date": "2026-10-02"
+  },
+  {
+   "id": "2",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Customer service ignored me for a week.",
+   "date": "2026-10-03"
+  },
+  {
+   "id": "3",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Keeps freezing on my phone.",
+   "date": "2026-10-04"
+  },
+  {
+   "id": "4",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "App crashes when I open the stock list.",
+   "date": "2026-10-05"
+  },
+  {
+   "id": "5",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Sync is broken after the last update, lost my orders.",
+   "date": "2026-10-06"
+  },
+  {
+   "id": "6",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Customer service ignored me for a week.",
+   "date": "2026-10-07"
+  },
+  {
+   "id": "7",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Keeps freezing on my phone.",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "8",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "App crashes when I open the stock list.",
+   "date": "2026-10-09"
+  },
+  {
+   "id": "9",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Sync is broken after the last update, lost my orders.",
+   "date": "2026-10-10"
+  },
+  {
+   "id": "10",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Customer service ignored me for a week.",
+   "date": "2026-10-11"
+  },
+  {
+   "id": "11",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Keeps freezing on my phone.",
+   "date": "2026-10-12"
+  },
+  {
+   "id": "12",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "App crashes when I open the stock list.",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "13",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Sync is broken after the last update, lost my orders.",
+   "date": "2026-10-14"
+  },
+  {
+   "id": "14",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Customer service ignored me for a week.",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "15",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Keeps freezing on my phone.",
+   "date": "2026-10-16"
+  },
+  {
+   "id": "16",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "App crashes when I open the stock list.",
+   "date": "2026-10-17"
+  },
+  {
+   "id": "17",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Sync is broken after the last update, lost my orders.",
+   "date": "2026-10-18"
+  },
+  {
+   "id": "18",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Customer service ignored me for a week.",
+   "date": "2026-10-19"
+  },
+  {
+   "id": "19",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Keeps freezing on my phone.",
+   "date": "2026-10-20"
+  },
+  {
+   "id": "20",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "App crashes when I open the stock list.",
+   "date": "2026-10-21"
+  },
+  {
+   "id": "21",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Sync is broken after the last update, lost my orders.",
+   "date": "2026-10-22"
+  },
+  {
+   "id": "22",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Customer service ignored me for a week.",
+   "date": "2026-10-23"
+  },
+  {
+   "id": "23",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Keeps freezing on my phone.",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "24",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "App crashes when I open the stock list.",
+   "date": "2026-10-25"
+  },
+  {
+   "id": "25",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Sync is broken after the last update, lost my orders.",
+   "date": "2026-10-26"
+  },
+  {
+   "id": "26",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Customer service ignored me for a week.",
+   "date": "2026-10-27"
+  },
+  {
+   "id": "27",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Keeps freezing on my phone.",
+   "date": "2026-10-28"
+  },
+  {
+   "id": "28",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "App crashes when I open the stock list.",
+   "date": "2026-10-01"
+  },
+  {
+   "id": "29",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Sync is broken after the last update, lost my orders.",
+   "date": "2026-10-02"
+  },
+  {
+   "id": "30",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Customer service ignored me for a week.",
+   "date": "2026-10-03"
+  },
+  {
+   "id": "31",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Keeps freezing on my phone.",
+   "date": "2026-10-04"
+  },
+  {
+   "id": "32",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "App crashes when I open the stock list.",
+   "date": "2026-10-05"
+  },
+  {
+   "id": "33",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Sync is broken after the last update, lost my orders.",
+   "date": "2026-10-06"
+  },
+  {
+   "id": "34",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Customer service ignored me for a week.",
+   "date": "2026-10-07"
+  },
+  {
+   "id": "35",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Keeps freezing on my phone.",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "36",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "App crashes when I open the stock list.",
+   "date": "2026-10-09"
+  },
+  {
+   "id": "37",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Sync is broken after the last update, lost my orders.",
+   "date": "2026-10-10"
+  },
+  {
+   "id": "38",
+   "rating": 1,
+   "title": "Not happy",
+   "text": "Customer service ignored me for a week.",
+   "date": "2026-10-11"
+  },
+  {
+   "id": "39",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "Keeps freezing on my phone.",
+   "date": "2026-10-12"
+  },
+  {
+   "id": "40",
+   "rating": 2,
+   "title": "Not happy",
+   "text": "App crashes when I open the stock list.",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "g0",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-01"
+  },
+  {
+   "id": "g1",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-02"
+  },
+  {
+   "id": "g2",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-03"
+  },
+  {
+   "id": "g3",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-04"
+  },
+  {
+   "id": "g4",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-05"
+  },
+  {
+   "id": "g5",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-06"
+  },
+  {
+   "id": "g6",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-07"
+  },
+  {
+   "id": "g7",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "g8",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-09"
+  },
+  {
+   "id": "g9",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-10"
+  },
+  {
+   "id": "g10",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-11"
+  },
+  {
+   "id": "g11",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-12"
+  },
+  {
+   "id": "g12",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "g13",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-14"
+  },
+  {
+   "id": "g14",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "g15",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-16"
+  },
+  {
+   "id": "g16",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-17"
+  },
+  {
+   "id": "g17",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-18"
+  },
+  {
+   "id": "g18",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-19"
+  },
+  {
+   "id": "g19",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-20"
+  },
+  {
+   "id": "g20",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-21"
+  },
+  {
+   "id": "g21",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-22"
+  },
+  {
+   "id": "g22",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-23"
+  },
+  {
+   "id": "g23",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "g24",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-25"
+  },
+  {
+   "id": "g25",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-26"
+  },
+  {
+   "id": "g26",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-27"
+  },
+  {
+   "id": "g27",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-28"
+  },
+  {
+   "id": "g28",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-01"
+  },
+  {
+   "id": "g29",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-02"
+  },
+  {
+   "id": "g30",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-03"
+  },
+  {
+   "id": "g31",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-04"
+  },
+  {
+   "id": "g32",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-05"
+  },
+  {
+   "id": "g33",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-06"
+  },
+  {
+   "id": "g34",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-07"
+  },
+  {
+   "id": "g35",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-08"
+  },
+  {
+   "id": "g36",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-09"
+  },
+  {
+   "id": "g37",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-10"
+  },
+  {
+   "id": "g38",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-11"
+  },
+  {
+   "id": "g39",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-12"
+  },
+  {
+   "id": "g40",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-13"
+  },
+  {
+   "id": "g41",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-14"
+  },
+  {
+   "id": "g42",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-15"
+  },
+  {
+   "id": "g43",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-16"
+  },
+  {
+   "id": "g44",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-17"
+  },
+  {
+   "id": "g45",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-18"
+  },
+  {
+   "id": "g46",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-19"
+  },
+  {
+   "id": "g47",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-20"
+  },
+  {
+   "id": "g48",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-21"
+  },
+  {
+   "id": "g49",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-22"
+  },
+  {
+   "id": "g50",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-23"
+  },
+  {
+   "id": "g51",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-24"
+  },
+  {
+   "id": "g52",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-25"
+  },
+  {
+   "id": "g53",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-26"
+  },
+  {
+   "id": "g54",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-27"
+  },
+  {
+   "id": "g55",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-28"
+  },
+  {
+   "id": "g56",
+   "rating": 5,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-01"
+  },
+  {
+   "id": "g57",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-02"
+  },
+  {
+   "id": "g58",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-03"
+  },
+  {
+   "id": "g59",
+   "rating": 4,
+   "title": "Good",
+   "text": "Works well for my shop.",
+   "date": "2026-10-04"
+  }
+ ]
+}

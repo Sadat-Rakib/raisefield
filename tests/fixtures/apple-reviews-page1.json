@@ -1,0 +1,4 @@
+{"feed": {"title": {"label": "iTunes Store: Customer Reviews - Big App"}, "entry": [
+ {"id": {"label": "r1"}, "im:rating": {"label": "1"}, "title": {"label": "Too pricey"}, "content": {"label": "The fees are crazy and they charged me twice."}, "updated": {"label": "2026-10-02T10:00:00-07:00"}},
+ {"id": {"label": "r2"}, "im:rating": {"label": "5"}, "title": {"label": "Love it"}, "content": {"label": "Great app."}, "updated": {"label": "2026-10-01T10:00:00-07:00"}},
+ {"id": {"label": "r3"}, "im:rating": {"label": "2"}, "title": {"label": "Crashes"}, "content": {"label": "It crashes every morning."}, "updated": {"label": "2026-09-30T10:00:00-07:00"}}]}}
