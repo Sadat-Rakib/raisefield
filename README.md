@@ -1,16 +1,14 @@
 # Raisefield
 
-Every post with "100+ VCs" or "150+ VCs" has one thing in common.
+I kept scrolling past apps for finding VCs.
 
-Want to know what?
+Most of them are stale data lists. The rest lock the useful part behind a Pro plan you have to pay for. And a lot of them are mostly US firms anyway.
 
-They're all US VCs.
+So I built Raisefield. It's a set of skills you run in the AI coding tool you already use. Tell it what you're building and where. It finds investors who did a deal in the last 12 months, in any country, and shows you the deal that proves it. Then it helps with the rest of the raise.
 
-Everyone shares US lists. But founders are everywhere, and so are the people who back them.
+Raisefield is free. No plan, no sign-up, no API key. You keep your money, your time and your energy for the raise itself.
 
-So this isn't another list that goes stale in a month. Raisefield is a set of skills you run yourself, in your own AI coding tool. Tell it what you're building and where. It finds investors who are active right now, in any country, and shows you the deal that proves it. Then it helps with the rest of the raise.
-
-Free. No account. No API key. Works in Claude Code, Codex, OpenCode, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Zed, ZCode and anything else that can read a file.
+Works in Claude Code, Codex, OpenCode, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Zed, ZCode and anything else that can read a file.
 
 Website: [raisefield.vercel.app](https://raisefield.vercel.app)
 

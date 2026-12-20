@@ -383,11 +383,11 @@ details p{padding:0 6rem 2.8rem 0;font-size:max(1.85rem,16px);line-height:1.6;co
 
 <section class="why" id="why">
   <span class="tag"><i><svg viewBox="0 0 24 24" fill="none" stroke="#1B48E8" stroke-width="2.200" stroke-linejoin="round"><path d="m12 4 9 4.500-9 4.500-9-4.500z" fill="#1B48E8"/><path d="m3 13 9 4.500 9-4.500"/></svg></i>Why Raisefield</span>
-  <h2>Stop pitching investors who were never going to fund you.</h2>
-  <p class="lede">Those “150+ VCs” posts are mostly US firms, copied from older lists, with no date on anything. If you're building in Lagos, Dhaka or São Paulo, many of those names were never going to reply. Raisefield starts from real deals instead.</p>
+  <h2>Finding investors shouldn't start with a paid plan.</h2>
+  <p class="lede">I kept scrolling past apps for finding VCs. Most were stale lists. The rest wanted a paid Pro plan before showing anything useful. So I built Raisefield: skills you run in the AI coding tool you already use. It's free, with no plan and no sign-up. You find investors who are active right now, in any country, and keep your money, time and energy for the raise.</p>
   <div class="cmp">
-    <div><h3>A “150+ VCs” post <span>Copied</span></h3><ul id="cmpA"></ul></div>
-    <div><h3>Raisefield <span>Checked</span></h3><ul id="cmpB"></ul></div>
+    <div><h3>Most VC finder apps <span>Stale or paid</span></h3><ul id="cmpA"></ul></div>
+    <div><h3>Raisefield <span>Free</span></h3><ul id="cmpB"></ul></div>
   </div>
 </section>
 
@@ -446,8 +446,8 @@ const ul='<ul>'+TOOLS.map(t=>'<li><svg viewBox="0 0 24 24" fill="none" stroke="c
 $('#track').innerHTML=ul+ul;
 
 /* comparison */
-const CA=['Mostly US firms, whatever you build and wherever you are','Copied from older lists, with no dates','No proof anyone on it invested this year','The same list for every founder','Out of date the week it is posted'];
-const CB=['Investors in your region, stage and sector','Every investor has a deal from the last 12 months','A link to that deal, so you can check it yourself','Ranked for your startup, with the reason','Run it again any time for a fresh list'];
+const CA=['Stale lists, often copied and undated','The useful part sits behind a paid Pro plan','Mostly US firms, wherever you are','No proof anyone on it invested this year','The same list for every founder'];
+const CB=['Free, with no plan and no sign-up','Runs in the AI coding tool you already use','Every investor has a deal from the last 12 months, with a link','Investors in your region, stage and sector','A fresh list every time you run it'];
 $('#cmpA').innerHTML=CA.map(t=>'<li><i>✕</i>'+t+'</li>').join('');
 $('#cmpB').innerHTML=CB.map(t=>'<li><i>✓</i>'+t+'</li>').join('');
 
